@@ -1,4 +1,4 @@
-# NestJS Skeleton
+# NestJS Skeleton ![Status: completed](https://img.shields.io/badge/status-completed-brightgreen)
 
 A production-ready NestJS REST API boilerplate with JWT authentication, Prisma ORM (PostgreSQL), BullMQ (Redis) queues, and nodemailer.
 
